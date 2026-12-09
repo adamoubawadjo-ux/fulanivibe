@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Association des Jeunes Peuls - Fulani Vibes. Culture, unité et développement à Bertoua.">
+<title>Fulani Vibes | Association des Jeunes Peuls</title>
+<style>
+:root{--yellow:#ffd400;--black:#080808;--white:#fff;--red:#c91420}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:#f5f5f5;color:#111}
+a{text-decoration:none;color:inherit}
+.topbar{background:var(--black);color:#fff;padding:10px 5%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px}
+.topbar span{margin-right:15px}
+.header{background:#fff;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 5%;position:sticky;top:0;z-index:10;box-shadow:0 3px 12px #0002}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:76px;height:76px;object-fit:contain;border-radius:50%}
+.brand h1{font-size:22px;line-height:1.1;font-weight:900}
+.brand h1 strong{display:block;color:#111;font-size:27px}
+.brand p{font-style:italic;font-size:12px;margin-top:5px}
+nav{display:flex;gap:17px;align-items:center;flex-wrap:wrap;font-weight:bold;font-size:14px}
+nav a:hover{color:#b18f00}
+.hero{position:relative;background:#000;color:#fff;min-height:450px;display:grid;place-items:center;overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;opacity:.68}
+.hero-content{position:relative;text-align:center;padding:35px 20px;text-shadow:2px 3px 5px #000;max-width:950px}
+.kicker{font-weight:900;font-size:clamp(20px,3vw,30px);font-style:italic}
+.hero h2{color:var(--yellow);font-size:clamp(42px,8vw,88px);font-weight:1000;line-height:.95;margin:12px 0;text-transform:uppercase}
+.hero h3{font-size:clamp(24px,4vw,42px);color:var(--yellow);font-weight:900}
+.hero .date{font-size:clamp(18px,3vw,28px);font-weight:900;margin:18px 0}
+.btn{display:inline-block;background:var(--yellow);color:#111;padding:13px 22px;border-radius:30px;font-weight:900;margin-top:12px;box-shadow:0 4px 12px #0003}
+.btn:hover{transform:translateY(-2px)}
+.values{background:#090909;color:#fff;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:22px 5%;text-align:center}
+.values div{border-right:1px solid #777;padding:8px;font-weight:bold}
+.values div:last-child{border:0}
+.values b{display:block;color:var(--yellow);font-size:24px;margin-bottom:8px}
+.section{padding:55px 5%;max-width:1400px;margin:auto}
+.section-title{text-align:center;font-size:clamp(26px,4vw,38px);font-weight:1000;margin-bottom:30px}
+.section-title span{color:#c19b00}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.about-img{width:100%;border-radius:12px;box-shadow:0 5px 20px #0002}
+.about p{font-size:17px;line-height:1.7;margin-bottom:12px}
+.checks{list-style:none;line-height:2;font-weight:bold}
+.checks li:before{content:"✔";color:#c19b00;margin-right:10px}
+.event-card{background:#111;color:#fff;border-radius:14px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;box-shadow:0 8px 25px #0002}
+.event-card img{width:100%;height:100%;object-fit:cover;min-height:300px}
+.event-info{padding:28px}
+.event-info h3{font-size:30px;color:var(--yellow);margin-bottom:15px}
+.event-info p{font-size:17px;line-height:1.8}
+.countdown{display:flex;gap:8px;margin:20px 0;flex-wrap:wrap}
+.countdown div{background:#222;border:1px solid var(--yellow);padding:10px;border-radius:8px;text-align:center;min-width:65px}
+.countdown strong{display:block;color:var(--yellow);font-size:24px}
+.countdown small{font-size:12px}
+.activities{display:grid;grid-template-columns:repeat(5,1fr);gap:15px}
+.activity{border-radius:12px;padding:20px 12px;text-align:center;color:#fff;font-weight:900;box-shadow:0 4px 12px #0002}
+.activity .emoji{font-size:40px;display:block;margin-bottom:10px}
+.green{background:#14852b}.red{background:#c91420}.blue{background:#1461c8}.purple{background:#8020a4}.brown{background:#8a4314}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gallery img{width:100%;height:220px;object-fit:cover;border-radius:10px}
+.join{background:linear-gradient(120deg,#080808,#242424);color:#fff;text-align:center;padding:45px 5%}
+.join h2{color:var(--yellow);font-size:clamp(28px,4vw,40px);margin-bottom:12px}
+.join p{font-size:17px;line-height:1.7}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.contact-box{background:#fff;border-radius:12px;padding:25px;box-shadow:0 3px 15px #0001}
+.contact-box p{line-height:2}
+form{display:grid;gap:12px}
+input,textarea,select{width:100%;padding:13px;border:1px solid #ccc;border-radius:8px;font:inherit}
+textarea{min-height:120px;resize:vertical}
+button{border:0;cursor:pointer;font:inherit}
+footer{background:#050505;color:#fff;padding:30px 5%}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:25px}
+footer h3{color:var(--yellow);margin-bottom:12px}
+footer p,footer a{line-height:1.9;color:#ddd}
+.copyright{border-top:1px solid #555;margin-top:25px;padding-top:15px;font-size:12px;text-align:center}
+@media(max-width:850px){.header{flex-direction:column}.brand h1{font-size:18px}.brand h1 strong{font-size:22px}nav{justify-content:center}.values{grid-template-columns:repeat(2,1fr)}.about-grid,.event-card,.contact-grid{grid-template-columns:1fr}.activities{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr}.event-card img{min-height:220px}}
+@media(max-width:480px){.topbar{justify-content:center;text-align:center}.brand img{width:60px;height:60px}nav{gap:10px;font-size:12px}.hero{min-height:390px}.values{padding:15px 3%}.section{padding:38px 4%}.gallery img{height:150px}}
+</style>
+</head>
+<body>
+<div class="topbar">
+ <div><span>📍 Bertoua, Cameroun</span><span>📞 +237 699 123 456</span><span>✉️ ajpfulanivibes@gmail.com</span></div>
+ <strong>Culture • Unité • Développement</strong>
+</div>
+<header class="header">
+ <a class="brand" href="#accueil">
+  <img src="affiche.jpg" alt="Logo Fulani Vibes">
+  <div><h1>Association des Jeunes Peuls<strong>FULANI VIBES</strong></h1><p>« Ensemble pour notre culture et notre avenir »</p></div>
+ </a>
+ <nav>
+  <a href="#accueil">⌂ Accueil</a><a href="#association">Notre Association</a><a href="#evenement">Événements</a><a href="#galerie">Galerie</a><a href="#inscription">Inscription</a><a href="#contact">Contact</a>
+ </nav>
+</header>
+<section class="hero" id="accueil">
+ <img src="affiche.jpg" alt="Affiche de l'événement Fulani Vibes">
+ <div class="hero-content">
+  <div class="kicker">ÉVÉNEMENT CULTUREL</div>
+  <h2>FULANI VIBES</h2><h3>À BERTOUA</h3>
+  <div class="date">📅 Le 10 JANVIER 2027 &nbsp; | &nbsp; 📍 À BERTOUA</div>
+  <p>Danse traditionnelle • Quiz • Débat • Théâtre • Contes</p>
+  <a class="btn" href="#evenement">Découvrir l'événement ➜</a>
+ </div>
+</section>
+<section class="values">
+ <div><b>👥</b>Une Association Unie<br>pour la jeunesse peule</div>
+ <div><b>🏆</b>Promouvoir notre culture<br>et nos valeurs</div>
+ <div><b>🤝</b>Agir ensemble pour<br>un meilleur avenir</div>
+ <div><b>💎</b>Développer la solidarité<br>et l'entraide</div>
+</section>
+<section class="section about" id="association">
+ <h2 class="section-title">À PROPOS <span>DE NOUS</span></h2>
+ <div class="about-grid">
+  <img class="about-img" src="affiche.jpg" alt="Association Fulani Vibes et culture peule">
+  <div><p>L'Association des Jeunes Peuls – Fulani Vibes est une organisation culturelle et sociale qui œuvre pour l'unité, la promotion de notre culture peule et le développement de la jeunesse à Bertoua et dans la région de l'Est.</p>
+  <ul class="checks"><li>Notre vision : une jeunesse unie et prospère</li><li>Notre mission : valoriser notre culture</li><li>Nos valeurs : respect, solidarité, entraide</li></ul>
+  <a class="btn" href="#contact">En savoir plus ➜</a></div>
+ </div>
+</section>
+<section class="section" id="evenement">
+ <h2 class="section-title">PROCHAIN <span>ÉVÉNEMENT</span></h2>
+ <div class="event-card"><img src="affiche.jpg" alt="Affiche Fulani Vibes Bertoua">
+  <div class="event-info"><h3>FULANI VIBES À BERTOUA</h3><p>📅 <b>10 janvier 2027</b><br>📍 <b>Bertoua, Cameroun</b><br>Au programme : culture, partage, unité et solidarité.</p>
+   <div class="countdown" id="countdown"><div><strong>--</strong><small>Jours</small></div><div><strong>--</strong><small>Heures</small></div><div><strong>--</strong><small>Minutes</small></div><div><strong>--</strong><small>Secondes</small></div></div>
+   <a class="btn" href="#inscription">Participer à l'événement</a>
+  </div>
+ </div>
+</section>
+<section class="section">
+ <h2 class="section-title">AU <span>PROGRAMME</span></h2>
+ <div class="activities">
+  <div class="activity green"><span class="emoji">💃</span>Danse traditionnelle</div><div class="activity red"><span class="emoji">❓</span>Quiz</div><div class="activity blue"><span class="emoji">🗣️</span>Débat</div><div class="activity purple"><span class="emoji">🎭</span>Théâtre</div><div class="activity brown"><span class="emoji">📖</span>Contes</div>
+ </div>
+</section>
+<section class="section" id="galerie">
+ <h2 class="section-title">GALERIE <span>PHOTOS</span></h2>
+ <div class="gallery"><img src="affiche.jpg" alt="Culture Fulani Vibes"><img src="affiche.jpg" alt="Danse traditionnelle peule"><img src="affiche.jpg" alt="Événement culturel"><img src="affiche.jpg" alt="Association des jeunes"><img src="affiche.jpg" alt="Traditions peules"><img src="affiche.jpg" alt="Fulani Vibes à Bertoua"></div>
+</section>
+<section class="join" id="inscription">
+ <h2>REJOIGNEZ FULANI VIBES</h2><p>Vous souhaitez participer à nos activités ou devenir membre de l'association ?<br>Envoyez-nous votre demande via le formulaire de contact.</p><a class="btn" href="#contact">S'inscrire / Nous contacter</a>
+</section>
+<section class="section" id="contact">
+ <h2 class="section-title">CONTACTEZ <span>- NOUS</span></h2>
+ <div class="contact-grid">
+  <div class="contact-box"><h3>Nos coordonnées</h3><p>📍 Bertoua, Région de l'Est, Cameroun<br>📞 +237 699 123 456<br>✉️ ajpfulanivibes@gmail.com<br>🌍 Culture • Unité • Développement</p><p><b>Note :</b> remplace le téléphone et l'adresse e-mail par les coordonnées officielles de l'association.</p></div>
+  <div class="contact-box"><form id="contactForm"><input required placeholder="Votre nom"><input type="email" required placeholder="Votre adresse e-mail"><select required><option value="">Objet de votre message</option><option>Inscription comme membre</option><option>Participation à l'événement</option><option>Partenariat</option><option>Autre demande</option></select><textarea required placeholder="Votre message"></textarea><button class="btn" type="submit">Envoyer le message</button></form></div>
+ </div>
+</section>
+<footer>
+ <div class="footer-grid"><div><h3>FULANI VIBES</h3><p>Ensemble pour notre culture et notre avenir.<br>Culture • Unité • Développement</p></div><div><h3>Liens rapides</h3><p><a href="#accueil">Accueil</a><br><a href="#association">Notre association</a><br><a href="#evenement">Événements</a><br><a href="#galerie">Galerie</a></p></div><div><h3>Contact</h3><p>Bertoua, Cameroun<br>+237 699 123 456<br>ajpfulanivibes@gmail.com</p></div></div>
+ <div class="copyright">© 2027 Association des Jeunes Peuls – Fulani Vibes. Tous droits réservés.</div>
+</footer>
+<script>
+const target = new Date("2027-01-10T00:00:00+01:00").getTime();
+function updateCountdown(){
+ const el=document.getElementById("countdown");
+ let diff=target-Date.now();
+ if(diff<=0){el.innerHTML="<p>🎉 L'événement a commencé ou est passé !</p>";return;}
+ const days=Math.floor(diff/86400000), hours=Math.floor(diff%86400000/3600000), mins=Math.floor(diff%3600000/60000), secs=Math.floor(diff%60000/1000);
+ const vals=[[days,"Jours"],[hours,"Heures"],[mins,"Minutes"],[secs,"Secondes"]];
+ el.innerHTML=vals.map(v=>`<div><strong>${v[0]}</strong><small>${v[1]}</small></div>`).join("");
+}
+updateCountdown();setInterval(updateCountdown,1000);
+document.getElementById("contactForm").addEventListener("submit",function(e){e.preventDefault();alert("Le formulaire est une maquette. Pour recevoir les messages, il faudra le connecter à PHP et à une base de données ou à un service d'e-mail.");});
+</script>
+</body>
+</html>
